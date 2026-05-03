@@ -1,0 +1,11 @@
+1. http://localhost:3000/
+= Hello, Server is running 🚀
+
+2. http://localhost:3000/about
+= This is About Page
+
+3. http://localhost:3000/contact
+= Contact us at support@example.com
+
+4. http://localhost:3000/user
+={"name":"Ullas","role":"Developer"}

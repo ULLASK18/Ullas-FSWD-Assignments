@@ -1,0 +1,24 @@
+project/
+│
+├── public/
+│   └── index.html
+│
+├── src/
+│   ├── components/
+│   │   ├── Header.js
+│   │   ├── Footer.js
+│   │   └── TodoItem.js
+│   │
+│   ├── pages/
+│   │   ├── Home.js
+│   │   └── About.js
+│   │
+│   ├── assets/
+│   │   ├── images/
+│   │   └── styles/
+│   │
+│   ├── App.js
+│   └── index.js
+│
+├── package.json
+└── README.md
